@@ -1,1 +1,93 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">♟ CHESS</div>
+        <nav>
+            <button onclick="showScreen('home')">Home</button>
+            <button onclick="showScreen('play')">Play</button>
+            <button onclick="showScreen('leaderboard')">Leaderboard</button>
+        </nav>
+        <button class="login-btn" onclick="showScreen('login')">
+            Sign In
+        </button>
+    </header>
+
+    <main>
+        <section id="home" class="screen active">
+            <div class="hero">
+                <h1>Play Chess.</h1>
+                <p>A simple place to play, compete and improve.</p>
+                <button class="primary-btn" onclick="showScreen('play')">
+                    Play Chess
+                </button>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-card" onclick="showScreen('computer')">
+                    <h2>🤖</h2>
+                    <h3>Play Computer</h3>
+                    <p>Challenge an AI opponent.</p>
+                </div>
+
+                <div class="menu-card" onclick="showScreen('online')">
+                    <h2>🌐</h2>
+                    <h3>Play Online</h3>
+                    <p>Play against other players.</p>
+                </div>
+
+                <div class="menu-card" onclick="showScreen('leaderboard')">
+                    <h2>🏆</h2>
+                    <h3>Leaderboard</h3>
+                    <p>See the top players.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="play" class="screen">
+            <h1>Play Chess</h1>
+            <div id="chess-board" class="chess-board"></div>
+            <p id="game-status">White to move</p>
+            <button class="primary-btn" onclick="restartGame()">
+                Restart Game
+            </button>
+            <button onclick="showScreen('home')">Back</button>
+        </section>
+
+        <section id="computer" class="screen">
+            <h1>Play Computer</h1>
+            <p>Computer opponent coming soon!</p>
+            <button onclick="showScreen('home')">Back</button>
+        </section>
+
+        <section id="online" class="screen">
+            <h1>Online Multiplayer</h1>
+            <p>Online multiplayer coming soon!</p>
+            <button onclick="showScreen('home')">Back</button>
+        </section>
+
+        <section id="leaderboard" class="screen">
+            <h1>Leaderboard</h1>
+            <p>Player rankings coming soon!</p>
+            <button onclick="showScreen('home')">Back</button>
+        </section>
+
+        <section id="login" class="screen">
+            <h1>Sign In</h1>
+            <p>Player accounts coming soon!</p>
+            <button onclick="showScreen('home')">Back</button>
+        </section>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
+
